@@ -289,3 +289,9 @@ try:
     SHOTS.update(shots_show.SHOW)
 except ImportError:
     pass
+try:
+    import shots_town
+    SHOTS.update(shots_town.SHOTS_T)
+    setup = shots_town.setup
+except ImportError:
+    pass

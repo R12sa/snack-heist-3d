@@ -124,4 +124,11 @@ def make_friends():
     a = Char2('f1', 0x8d5524, 0x2fb37a, 0x1f7a52, 0xf4f4f4, hair=0x1b1b1b, sole=0x2fb37a, stripe=0xffffff)
     b = Char2('f2', 0xf1c27d, 0xff7aa8, 0xc4507c, 0xf4f4f4, hair=0xe0b34a, long=True, hairstyle='long', sole=0xff7aa8)
     c = Char2('f3', 0xffdbac, 0xf2a33a, 0x3a5a9a, 0xf4f4f4, hair=0x7a3b16, cap=0x3a5a9a, sole=0xf2a33a)
-    return [a, b, c]
+    # extra town cast (names: cop, child, twin, twinS, teacher, kmom)
+    cop = Char2('cop', 0xe0ac7e, 0x2b4a9e, 0x1c2a52, 0x111111, cap=0x1c2a52, collar=0x1c2a52, belt=0x111111, sole=0x111111, glasses=True, accent=0xffd34d, scale=1.15)
+    child = Char2('child', 0xf1c27d, 0xff9a3a, 0x3a5a9a, 0xf4f4f4, hair=0x3a2a1a, scale=.78, sole=0xff9a3a)
+    twin = Char2('twin', 0xf5cd30, 0x23232e, 0x23232e, 0x111111, hair=0x5a3a1e, collar=0xffffff, belt=0x111111, sole=0x111111, accent=0xcc2233)
+    twinS = Char2('twinS', 0xf5cd30, 0x23232e, 0x23232e, 0x111111, hair=0x5a3a1e, collar=0xffffff, belt=0x111111, sole=0x111111, accent=0xcc2233, scale=.3)
+    teacher = Char2('teacher', 0xf1c27d, 0x2f6f6f, 0x333344, 0x222222, hair=0x3a2a2a, long=True, hairstyle='long', glasses=True, scale=1.15, collar=0xffffff, sole=0x222222)
+    kmom = Char2('kmom', 0xc68642, 0xe84a5f, 0x2a2a3a, 0xf4f4f4, hair=0x1b1b1b, long=True, hairstyle='long', scale=1.15, sole=0xe84a5f)
+    return [a, b, c, cop, child, twin, twinS, teacher, kmom]

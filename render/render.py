@@ -30,6 +30,7 @@ for (job, wi) in zip(jobs, w):
     acc += wi
 print(f'chunk {a.chunk}/{a.of}: {len(mine)} of {len(jobs)} frames', flush=True)
 G = build(res=(a.width, a.height), spp=a.spp); S = G['S']; cur = {}
+if hasattr(shots, 'setup'): shots.setup(G)
 def handler(scene, *x):
     shots.reset(G); shots.SHOTS[cur['n']]((scene.frame_current - 1) / FPS, G, cur['L'])
 bpy.app.handlers.frame_change_pre.append(handler)
